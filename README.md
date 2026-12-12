@@ -4,7 +4,7 @@
 ## 6. Implementation of string manipulation.
 # Ex.No:11
   Formulate a C program to convert a given decimal number into its binary equivalent and display it.
-# Date : 
+# Date : 3/11/2026 
 # Aim:
 To formulate a C program to convert a decimal number into its binary equivalent and display it.
 # Algorithm:
@@ -28,7 +28,46 @@ To formulate a C program to convert a decimal number into its binary equivalent 
 ### Step 8: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int num, rem, binary[32], i = 0, k;
+
+    printf("Enter a decimal number: ");
+    scanf("%d", &num);
+
+    if (num == 0)
+    {
+        printf("Binary equivalent = 0");
+    }
+    else if (num > 0)
+    {
+        while (num > 0)
+        {
+            rem = num % 2;
+            binary[i] = rem;
+            num = num / 2;
+            i++;
+        }
+
+        printf("Binary equivalent = ");
+
+        for (k = i - 1; k >= 0; k--)
+        {
+            printf("%d", binary[k]);
+        }
+    }
+    else
+    {
+        printf("Please enter a positive number");
+    }
+
+    return 0;
+}
 # Output:
+<img width="836" height="302" alt="Screenshot 2026-12-12 114447" src="https://github.com/user-attachments/assets/dc04380f-ed89-49d9-8c66-92a9bf7f6ea4" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
